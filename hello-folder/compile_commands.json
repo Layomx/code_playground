@@ -1,0 +1,14 @@
+[
+  {
+    "arguments": [
+      "/usr/bin/gcc",
+      "-c",
+      "-o",
+      "programa",
+      "archivo.c"
+    ],
+    "directory": "/home/layomx/ProyectosC/hello-folder",
+    "file": "/home/layomx/ProyectosC/hello-folder/archivo.c",
+    "output": "/home/layomx/ProyectosC/hello-folder/programa"
+  }
+]

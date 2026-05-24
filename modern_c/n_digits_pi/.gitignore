@@ -1,0 +1,9 @@
+```text
+n_digits_pi
+*.o
+*.out
+*.a
+*.so
+*.dll
+*.dylib
+
